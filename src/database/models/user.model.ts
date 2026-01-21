@@ -36,6 +36,14 @@ export class User extends Model {
     })
     declare email: string;
 
+    // Password
+    @Column({
+        type: DataType.STRING,
+        allowNull: false,
+        field: 'password'
+    })
+    declare password: string;
+
     @Column({
         type: DataType.DATE,
         allowNull: true,
